@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Changelog & Version History</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      padding: 2rem 1rem;
+      background-color: #f5f5dc;
+      background-image: 
+      linear-gradient(0deg, rgba(90, 70, 40, 0.3) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(90, 70, 40, 0.3) 1px, transparent 1px);
+      background-size: 32px 32px;
+      background-position: 0 0;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 1.3rem;
+      color: #5a4222;
+      margin-bottom: 1.5rem;
+      line-height: 1.4;
+    }
+
+    .wrapper {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .box {
+      flex: 1;
+      max-width: 400px;
+      max-height: 450px;
+      overflow-y: auto;
+      background-color: #fff8dc;
+      border: 1px solid #c19a6b;
+      box-shadow: 0 0 18px #c19a6b;
+      border-radius: 24px;
+      padding: 1.5rem;
+      scroll-behavior: smooth;
+    }
+
+    .box h2 {
+      text-align: center;
+      color: #5a4222;
+      font-size: 1.3rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .log-entry {
+      border-left: 4px solid #c19a6b;
+      padding-left: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .log-entry h3 {
+      font-size: 1.05rem;
+      color: #5a4222;
+      margin-bottom: 0.25rem;
+    }
+
+    .log-entry small {
+      font-size: 0.85rem;
+      color: #666;
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .log-entry p {
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    /* Mobile layout: stack vertically, Changelog first */
+    @media (max-width: 768px) {
+      .wrapper {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .box {
+        width: 100%;
+        max-width: 100%;
+        max-height: 400px;
+      }
+
+      .box:first-child {
+        order: 1;
+      }
+
+      .box:last-child {
+        order: 2;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="section-title">
+  <strong>Changelog & Version History</strong><br>
+  View changes and previous versions of my personal website.
+</div>
+
+<div class="wrapper">
+  <!-- Changelog Box -->
+  <div class="box">
+    <h2>Changelog</h2>
+    <small style="display: block; text-align: center; margin-top: -0.5rem; margin-bottom: 1rem; color: #888;">
+    Updates from Version 3 onward
+  </small>
+
+    <div class="log-entry">
+      <h3>v3.1 – Added Changelog</h3>
+      <small>July 24, 2025</small>
+      <p>Created a “Changelog” section to track updates made to the website — helpful for both myself and visitors.</p>
+    </div>
+
+    <div class="log-entry">
+      <h3>v3.1 – Added Version History</h3>
+      <small>July 24, 2025</small>
+      <p>Created a “Version History” section to list previous versions of my personal website. Moved this log from the Portfolio since it's about the site itself, not a separate project.</p>
+    </div>
+
+     <div class="log-entry">
+      <h3>v3.1 – Relocated Previous Versions to Updates</h3>
+      <small>July 25, 2025</small>
+      <p>Moved older versions of my personal website from the Portfolio section to the Update's section under Version History for better organization.</p>
+    </div>
+
+    <div class="log-entry">
+      <h3>v3.1 – Grid Background Updated</h3>
+      <small>July 25, 2025</small>
+      <p>Switched to a tighter and clearer grid layout for improved visual clarity.</p>
+    </div>
+
+    <div class="log-entry">
+      <h3>v3.1 – Portfolio Corners Tweaked</h3>
+      <small>July 25, 2025</small>
+      <p>I rounded the corners of portfolio boxes.</p>
+    </div>
+
+   <div class="log-entry">
+      <h3>v3.1 – Fixed Social Box Layout</h3>
+      <small>July 26, 2025</small>
+      <p>Redesigned “My Socials” in Figma and used ChatGPT to help with the initial HTML layout, then adjusted and refined everything myself.</p>
+    </div>
+
+    <div class="log-entry">
+      <h3>v3.1 – Replaced GitHub with Discord in "My Socials"</h3>
+      <small>August 11, 2025</small>
+      <p>Replaced GitHub with Discord in "My Social"</p>
+    </div>
+    
+    <div class="log-entry">
+      <h3>v3.1 – Added Click Hint in "My Socials"</h3>
+      <small>August 11, 2025</small>
+      <p>Added a subtle “(click to open)” label to "My Social" to make them more noticeable as clickable items.</p>
+    </div>
+
+
+
+  </div>
+
+  <!-- Version History Box -->
+  <div class="box">
+    <h2>Version History</h2>
+
+    <div class="log-entry">
+      <h3>v1.0</h3>
+      <small>May 10, 2025</small>
+      <a href="https://jirowhz.github.io/ClickCloudVER.1/Index.html" target="_blank">View Website</a>
+      <p>My first personal website — built using what I learned from school. Simple structure, basic design.</p>
+    </div>
+
+    <div class="log-entry">
+      <h3>v2.0</h3>
+      <small>May 24, 2025</small>
+      <a href="https://jirowhz.github.io/ClickCloudVER.2/Login.html" target="_blank">View Website</a>
+      <p>This version introduced my current aesthetic. Inspired by my phone’s Notes app — beige tones and a grid-style background were added.</p>
+    </div>
+
+    <div class="log-entry">
+      <h3>v3.0</h3>
+      <small>June 17, 2025</small>
+      <a href="https://jirowhz.github.io/ClickCloudVER.3/Login.html" target="_blank">View Website</a>
+      <p>Major redesign released as Version 3. Improved layout structure, enhanced mobile responsiveness, and applied a more refined visual style while keeping the familiar grid background.</p>
+    </div>
+
+  </div>
+</div>
+
+
+
+    </div>
+  </div>
+
+</body>
+</html>

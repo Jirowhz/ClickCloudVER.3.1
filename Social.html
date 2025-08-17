@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Social’s</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #f5f5dc;
+      background-image: 
+        linear-gradient(0deg, rgba(90, 70, 40, 0.3) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(90, 70, 40, 0.3) 1px, transparent 1px);
+      background-size: 32px 32px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 2rem 1rem;
+      min-height: 100vh;
+      color: #333;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .outer-box {
+      background: #fff2d5;
+      border: 1px solid #c19a6b;
+      border-radius: 25px;
+      box-shadow: 0 0 8px #c19a6b;
+      padding: 2rem;
+      width: 90%;
+      max-width: 600px;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .social-box {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      background: #fdf6e3;
+      border: 1px solid #c19a6b;
+      border-radius: 20px;
+      padding: 1.5rem;
+      box-shadow: 0 0 4px #c19a6b;
+      text-decoration: none;
+      color: inherit;
+      transition: background 0.3s;
+    }
+
+    .social-box:hover {
+      background: #f2e2c4;
+    }
+
+    .social-icon {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: #fff;
+      border: 2px solid #c19a6b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .social-icon img {
+      width: 60%;
+      height: 60%;
+      object-fit: contain;
+    }
+
+    .social-text {
+      font-size: 0.95rem;
+      line-height: 1.4;
+    }
+
+    .social-text strong {
+      display: block;
+      font-weight: 600;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.6rem;
+      }
+
+      .outer-box {
+        padding: 1.5rem;
+      }
+
+      .social-box {
+        padding: 1rem;
+        gap: 1rem;
+      }
+
+      .social-icon {
+        width: 44px;
+        height: 44px;
+      }
+
+      .social-text {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>My Social’s</h1>
+
+  <div class="outer-box">
+
+    <a class="social-box" href="https://t.me/jir0whzz" target="_blank">
+      <div class="social-icon">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png" alt="Telegram">
+      </div>
+      <div class="social-text">
+        <strong>Telegram</strong>
+        Fastest way to contact me <span style="opacity:0.6; font-size:0.85em;">(click to open)</span>
+      </div>
+    </a>
+
+    <a class="social-box" href="https://www.instagram.com/Jir0whz_z" target="_blank">
+      <div class="social-icon">
+        <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram">
+      </div>
+      <div class="social-text">
+        <strong>Instagram</strong>
+        Another social I rarely use <span style="opacity:0.6; font-size:0.85em;">(click to open)</span>
+      </div> 
+    </a>
+
+    <a class="social-box" href="https://discord.com/users/913437487236542494" target="_blank">
+      <div class="social-icon">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111370.png" alt="Discord">
+      </div>
+      <div class="social-text">
+        <strong>Discord</strong>
+        Chat with me <span style="opacity:0.6; font-size:0.85em;">(click to open)</span>
+      </div>
+    </a>
+
+
+  </div>
+
+</body>
+</html>

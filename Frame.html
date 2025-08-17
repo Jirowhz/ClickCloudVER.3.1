@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClickCloud_Ver3.1</title>
+  <link rel="icon" type="image/png" href="Logo.png" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Fredoka', sans-serif;
+    }
+
+    html, body {
+      height: 100%;
+      overflow: hidden;
+      background-color: #f5f5dc;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+    }
+
+    nav {
+      background-color: #f5f5dc;
+      border-radius: 0 0 50px 50px;
+      box-shadow:
+        inset 0 -3px 6px rgba(0, 0, 0, 0.08),
+        0 0 8px #c19a6b,
+        0 0 16px #c19a6b;
+      padding: 1rem 2rem;
+      z-index: 10;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      list-style: none;
+      gap: 2.5rem;
+    }
+
+    nav a {
+      color: #693c05;
+      text-decoration: none;
+      font-size: 1.05rem;
+      font-weight: 500;
+      padding: 8px 14px;
+      border-radius: 12px;
+      transition: all 0.25s ease;
+      position: relative;
+    }
+
+    nav a:hover,
+    nav a:focus {
+      background-color: #f6d8ad;
+      color: #3b2a16;
+      box-shadow: 0 0 6px #c19a6b, 0 0 12px #c19a6b;
+      transform: scale(1.07);
+      outline: none;
+    }
+
+    .iframe-container {
+      flex: 1;
+      height: calc(100vh - 110px);
+      overflow: hidden;
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      background-color: transparent;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        gap: 1.5rem;
+      }
+
+      .iframe-container {
+        height: calc(100vh - 140px);
+      }
+
+      nav a {
+        font-size: 1rem;
+        padding: 6px 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav aria-label="Main Navigation">
+    <ul>
+      <li><a href="Home.html" target="contentFrame">Home</a></li>
+      <li><a href="About.html" target="contentFrame">About</a></li>
+      <li><a href="Portfolio.html" target="contentFrame">Portfolio</a></li>
+      <li><a href="Social.html" target="contentFrame">My Social's</a></li>
+      <li><a href="ChangLog.html" target="contentFrame">Update's</a></li>
+    </ul>
+  </nav>
+
+  <div class="iframe-container">
+    <iframe src="Home.html" name="contentFrame" title="Page content"></iframe>
+  </div>
+
+</body>
+</html>
